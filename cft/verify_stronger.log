@@ -1,0 +1,4 @@
+identity: 20 boxes, 160 exact coefficients
+scalar-spin states: 180 boxes, 11520 exact coefficients
+positive-spin states: 1440 boxes, 737280 exact coefficients
+Verified strict scalar bound Delta < 9/5.

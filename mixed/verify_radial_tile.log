@@ -1,0 +1,6 @@
+sigma: identity >= 1/10, light leading coefficient >= -2/25, higher >= 0
+epsilon: identity >= -290, every nonidentity coefficient >= 5
+mixed: descendant contributes > 30625/702 > 39, full norm < 39
+excluded closed tile: a=[1/2, 25001/50000], b=[187/250, 94/125]
+linear coupled dual: even determinant, identity margin, shared primary check passed
+near b=1.41: A_epsilon(r_*) > 1/[3*1755^2*(a-1/2)^2] for a>1/2

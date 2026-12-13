@@ -1,0 +1,8 @@
+.lake/
+*.olean
+*.ilean
+__pycache__/
+*.npz
+papers/*.aux
+papers/*.log
+papers/*.out

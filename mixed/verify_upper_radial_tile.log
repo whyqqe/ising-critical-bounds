@@ -1,0 +1,6 @@
+sigma: identity >= 1/10, light primary >= -1/2, higher energies >= 0
+epsilon: identity >= -51, every nonidentity energy >= 1/2 in the functional
+energy interval [3,20] certified in 21 closed pieces
+mixed: descendant contributes > 16000/351 > 18, full norm < 18
+excluded closed tile: a=[1/2, 500001/1000000], b=[109999999/100000000, 110000001/100000000]
+linear coupled dual: even determinant, identity margin, shared primary check passed

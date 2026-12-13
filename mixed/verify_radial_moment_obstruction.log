@@ -1,0 +1,3 @@
+homogeneous ray weights (besides weight 1 at E=b): [0.10469353, 0.049061637, 0.19075756]
+normalized base weights (besides identity): [0.088400504, 0.52248653, 0.040892415]
+Both are exactly positive and solve all three rows in Q(sqrt(2)).

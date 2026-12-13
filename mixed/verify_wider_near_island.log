@@ -1,0 +1,4 @@
+order-seven polynomial: identity >= 0.99, light >= -1.75, all tail nonnegative (5 closed finite pieces)
+lambda_squared > 24/25, A_epsilon < 111/20, residual product < (13/20)^2
+odd multiplier > 271/100; mixed crossing violates the residual bound
+excluded: a=[101/200,203/400], b=[353/250,1413/1000], |lambda_eee| <= 33/20

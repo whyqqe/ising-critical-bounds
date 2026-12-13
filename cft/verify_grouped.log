@@ -1,0 +1,5 @@
+identity: 8 boxes, 64 exact coefficients
+high zero-spin states: 72 boxes, 4608 exact coefficients
+positive-spin states: 576 boxes, 294912 exact coefficients
+grouped low scalar primaries: 256 boxes, 204800 exact coefficients
+Verified strict scalar bound Delta < 31/20 including low descendants.

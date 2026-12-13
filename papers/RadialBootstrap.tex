@@ -1,0 +1,306 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,longtable,array,calc,xcolor,graphicx}
+\usepackage[margin=25mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\emergencystretch=4em
+
+\title{Radial certificates for scalar gaps and mixed crossing in three dimensions}
+\author{Hanyong Wang}
+\date{13 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a real scalar of dimension $a\in[0.5181,0.5182]$ in a unitary three-dimensional conformal field theory, we obtain a coupled nonidentity scalar primary of dimension strictly below $1.47$. We give a ninth-order functional with rational positivity checks over unbounded spin and energy domains. Grouping the second levels of both scalar and tensor families permits spin two down to the conservation threshold. A separate seventh-order argument excludes a mixed rectangle under an extra three-point coupling bound. The results assume conformal crossing data.
+\end{abstract}
+\setcounter{secnumdepth}{2}
+\section{Questions and hypotheses}
+
+A gap estimate for an identical scalar must handle three sources of spectral weight near the bottom of a radial expansion. A scalar primary contributes a positive leading term. Its second level can contribute at angular momentum two. A spin-two primary can enter independently at dimension three. A test that forgets the family to which each state belongs must be positive on a larger set of measures than crossing requires. We keep just enough family information to constrain both low channels while using a state-by-state test at high energy.
+
+Assume a reflection-positive three-dimensional Euclidean conformal field theory (CFT) with a unique vacuum, the state-operator correspondence, unit-normalized real scalar primaries and a convergent radial operator product expansion (OPE). We assume the usual conformal multiplet decomposition after quotienting null states and normal convergence allowing the finite derivatives below. One may instead take the positive expansions, support, level coefficients and crossing equations specified below as hypotheses. A scalar is called coupled when its squared OPE coefficient is positive.
+
+\textbf{Theorem 1.} Let $\phi$ have dimension $a$. If $5181/10000\le a\le2591/5000$, there exists a coupled scalar primary other than the identity in $\phi\times\phi$ of dimension $\Delta<147/100$. We impose no additional gap above the spin-two unitarity threshold and no upper bound on the stress-tensor central charge.
+
+\textbf{Corollary.} If $\phi=\sigma$ is odd for a $\mathbb Z_2$ symmetry, this scalar is even. If at most one relevant nonidentity even scalar exists, the bound applies to that operator $\epsilon$. If it generates the thermal deformation and $\nu=1/(3-\Delta_\epsilon)$, then $\nu<100/153$. These identifications require separate hypotheses. In particular the theorem does not construct a conformal scaling limit of a lattice measure.
+
+\textbf{Theorem 2.} Consider a unit-normalized odd scalar $\sigma$ and even scalar $\epsilon$ with dimensions $a,b$. Suppose the only allowed relevant nonidentity even scalar primary in either identical OPE is $\epsilon$. Then throughout
+\[
+ [101/200,203/400]\times[353/250,1413/1000]
+\]
+one must have $|\lambda_{\epsilon\epsilon\epsilon}|>33/20$. We impose no uniqueness condition on the odd relevant scalars.
+
+This rectangle lies to the left of the external band of Theorem 1. The two results cannot be intersected to claim an isolated Ising spectrum. In Theorem 2 the light even operator controls two residual norms. Its large overlap with a particular odd descendant then contradicts the mixed crossing relation if the even three-point coupling is small enough.
+
+\subsection{Context and comparison}
+
+We use the radial coordinates and level recursion of Hogervorst and Rychkov \cite{HR}, especially equations (3.11)--(3.14) and Section 4.2. For mixed crossing conventions see Kos, Poland and Simmons-Duffin \cite{KPS}, equation (3.3). The single-correlator calculations in \cite{ES,GZ} give important numerical comparisons. The certified result discussed in \cite{R} uses additional spectral information including a spin-two gap. Comparisons of scalar bounds should specify both the external interval and the spectrum admitted in the test. Numerical Ising data \cite{C} motivate the parameter ranges but never enter the proofs. Our objective is a short coefficient list with a check over continuous domains. We do not claim an optimal exclusion curve.
+
+\section{From crossing to polynomial rows}
+
+Set $z_1=(1+x)/2$, $z_2=(1+y)/2$ and
+\[
+ \rho(z)=\frac{z}{(1+\sqrt{1-z})^2},\qquad
+ r_*=\rho(1/2)=3-2\sqrt2 .
+\]
+Use the branch positive on the real interval. With $u=z_1z_2$, $v=(1-z_1)(1-z_2)$, identical crossing is $v^a g(u,v)=u^a g(v,u)$. Thus $u^{-a}g$ is invariant under $(x,y)\mapsto(-x,-y)$. Divide by the constant $4^a$ so the vacuum term at the center has value one. Every Taylor coefficient of odd total degree must vanish.
+
+Write $\rho_i=\rho(z_i)$, $r=\sqrt{\rho_1\rho_2}$ and $\eta=(\rho_1+\rho_2)/(2r)$. In a radial family the terms have the form
+\[
+ c_{\Delta,\ell}\,B_{n,j}\,r^{\Delta+n}P_j(\eta),
+ \qquad B_{0,\ell}=1,\quad P_j(1)=1.
+\]
+The factor $4^\Delta$ may be absorbed into $c_{\Delta,\ell}$. All weights are nonnegative. Indeed the antipodal pair is invariant under rotations fixing its axis. In each spin representation it selects the component with magnetic quantum number zero along that axis. The normalized matrix element between the two axes is the Legendre polynomial. Reflection positivity expresses the coefficient as the squared norm of the projection, summed over multiplicities.
+
+Only even primary spins occur. Reversing the axis exchanges the identical insertions and kills all odd spherical harmonics. The three-point descendant generating function at antipodal insertions has even parity for even primary spin, so only even levels contribute. At level $n$, $j\le\ell+n$ by tensoring with $n$ vectors.
+
+\subsection{Angular moments}
+
+On the Euclidean slice put $\rho_1=re^{it},\rho_2=re^{-it}$. Expand $P_j(\cos t)=\sum_m p_{jm} e^{imt}$. The coefficients are symmetric, nonnegative and sum to one. Indeed the Legendre generating function factors as
+\[
+ (1-we^{it})^{-1/2}(1-we^{-it})^{-1/2}.
+\]
+Each factor has positive binomial coefficients in its argument. Coefficient extraction in $w$ proves the assertion. The Fourier modes for fixed $j$ have fixed relative weights. Treating them as independently adjustable positive contributions would discard this information.
+
+Write $E=\Delta+n$, $e=\sqrt2 E$ and $M=\sqrt2 m$. Since $r^Ee^{imt}=\rho_1^{(E+m)/2}\rho_2^{(E-m)/2}$, the two-variable rows are products of one-variable Taylor series. The Euclidean identity extends to independent variables in a complex neighbourhood of the center by analyticity. For a formal variable $q$ let
+\[
+ f_q(x)=(1+x)^{-a}
+  \left(\frac{\rho((1+x)/2)}{r_*}\right)^{q/\sqrt2}
+ =\sum_{i\ge0}F_i(q)x^i .
+\]
+Since $(\log f_q)'=(q/\sqrt{1-x}-a)/(1+x)$, define
+\[
+ L_h(q)=(-1)^h\left[-a+q\sum_{k=0}^h(-1)^k
+   \binom{2k}{k}4^{-k}\right],\quad
+ F_{i+1}=\frac1{i+1}\sum_{h=0}^i L_h F_{i-h},\quad F_0=1 .
+\]
+The recurrence includes the Taylor factorials. Applying the weights below to raw derivatives would give a different test.
+
+With $q_\pm=(e\pm M)/2$ define
+\[
+ W_{ik}(a,e,j)=\frac12\mathbb E_j
+ [F_i(q_+)F_k(q_-)+F_k(q_+)F_i(q_-)] .
+\]
+Here expectation uses $p_{jm}$. This is the normalized row of a single state with its positive center weight factored out. Odd powers of $M$ drop out and
+\[
+ \mathbb E_j M^{2h}=(-2)^h(2h)![t^{2h}]P_j(\cos t).
+\]
+For direct reconstruction insert
+\[
+ P_j(1+w)=\sum_{s=0}^h
+ \frac{\prod_{i=0}^{s-1}(j-i)(j+i+1)}{2^s(s!)^2} w^s+O(w^{h+1})
+\]
+with $w=\cos t-1$. This follows by differentiating the Legendre differential equation at one. The product vanishes beyond integral $j$. Only $h\le4$ is needed. For example the constant moment is one and the second moment is $j(j+1)$. The row extends polynomially to real spin for sufficient positivity tests.
+
+\section{Four functionals and three support conditions}
+
+In increasing odd degree $n$, and within each degree in increasing $i=0,\ldots,\lfloor n/2\rfloor$, take $k=n-i$. Form
+\[
+ P(a,e,j)=10^{-8}\sum w_{ik}W_{ik}(a,e,j).
+\]
+For example the first row tests $W_{01}=e/2-a$. Each column below is a separate test. A dash means a zero coefficient. The rightmost column proves Theorem 1.
+\begin{center}
+\begin{tabular}{crrrr}\toprule
+$(i,k)$ & $9/5$ & $31/20$ & $37/25$ & $147/100$\\\midrule
+(0,1) & -7835530 & -6001088 & -4113099 & -3579946 \\
+(0,3) & -39026866 & -42749754 & -49271992 & -39142905 \\
+(1,2) & 100000000 & 100000000 & 100000000 & 81486417 \\
+(0,5) & 41865393 & 42158821 & 32066352 & 16182555 \\
+(1,4) & -31660904 & -24819794 & 8718829 & 38653792 \\
+(2,3) & -100000000 & -100000000 & -100000000 & -100000000 \\
+(0,7) & -17411499 & -16639809 & -8603647 & 7970323 \\
+(1,6) & -1222113 & -3847931 & -16454134 & -42223258 \\
+(2,5) & 20237470 & 21917822 & 7662309 & -18618066 \\
+(3,4) & 50336144 & 45210250 & 46238720 & 67204969 \\
+(0,9) & -- & -- & -- & -7608852 \\
+(1,8) & -- & -- & -- & 14805576 \\
+(2,7) & -- & -- & -- & 15048878 \\
+(3,6) & -- & -- & -- & -44663229 \\
+(4,5) & -- & -- & -- & 28717835 \\
+\bottomrule\end{tabular}
+\end{center}
+Write $p_j(D)=P(a,\sqrt2 D,j)$. The crossing sum of the chosen functional vanishes, since it combines only odd total degrees. Each contribution is its action multiplied by the actual center weight. The goal is strict positivity at the vacuum and nonnegativity for all remaining contributions under a hypothetical gap.
+
+\subsection{A state-by-state test}
+
+For $1/2\le a\le13/25$ suppose the scalar gap is at least $9/5$. A spin-zero radial state other than the vacuum must then have energy at least $9/5$, since a positive-spin family starts at three or higher. Every positive radial spin satisfies $E-j\ge\Delta-\ell\ge1$ by the scalar gap and the spin unitarity bound. Thus column one only needs tests on $j=0,E\ge9/5$ and $j\ge2,E\ge j+1$, together with the vacuum. The sign checks in \texttt{verify\_stronger.py} give a contradiction and hence a strict bound on the entire band.
+
+\subsection{Keeping the first scalar descendants}
+
+For $0.518\le a\le0.519$ suppose the gap is at least $31/20$. Remove the scalar primaries below three together with their second levels. The scalar level-four states start above five. The remaining zero-spin states start at three, while the former positive-spin condition still holds. The second column tests the enlarged zero-spin threshold and the complete low scalar group derived below. See \texttt{verify\_grouped.py}. The narrower external interval and the change of grouping both matter in this comparison.
+
+\subsection{Which spin-two states need grouping?}
+
+Assume for contradiction that every coupled scalar other than the identity has $D\ge147/100$. A nonzero-spin primary obeys $D\ge\ell+1$. A scalar radial state of energy below three can only be a leading scalar. A spin-two state below five can be a leading tensor or a scalar descendant at level two. The scalar fourth level starts above five. Positive spins at least four start at five, and $E-j\ge D-\ell\ge1$ for all their descendants. For scalar families the latter inequality follows from $D>1$. Thus remove the leading and full second levels of the following families together:
+\[
+ \ell=0,\quad 147/100\le D<3,\qquad
+ \ell=2,\quad 3\le D<5 .
+\]
+All remaining nonvacuum terms lie in
+\[
+ (j=0,E\ge3),\quad (j=2,E\ge5),\quad (j\ge4,E\ge j+1).
+\]
+Some removed terms also lie in these regions. They are counted once in the groups only. Column three applies the same construction starting at $37/25$ on the same external interval as column four. This permits comparison of orders seven and nine with the same grouping.
+
+\subsection{Level coefficients and cleared inequalities}
+
+In the normalization above the second-level coefficients from the radial Casimir recursion \cite{HR} are
+\[
+\begin{array}{c|ccc}
+\ell & B_{2,0}&B_{2,2}&B_{2,4}\\\hline
+0&D/[6(D-1/2)]&4D/[3(D+1)]&0\\
+2&4(D-3)/[15(D-2)]&(23D-24)/[42(D-1/2)]&24(D+2)/[35(D+3)] .
+\end{array}
+\]
+The spin-two expressions are finite at three, with the first coefficient zero. The recursion at this level has nonzero Casimir differences there. This includes the conserved case without dividing by a null norm.
+
+A group acts by $p_\ell(D)+r_*^2\sum_j B_{2,j}p_j(D+2)$ after removing the primary center weight. Put $H=D-1/2$. Multiplication by $6H(D+1)$ and $210(D-2)H(D+3)$ respectively gives
+\[
+\begin{aligned}
+ Q_0={}&6H(D+1)p_0(D)+r_*^2D(D+1)p_0(D+2)\\
+       &+8r_*^2DHp_2(D+2),\\
+ Q_2={}&210(D-2)H(D+3)p_2(D)\\
+ &+56r_*^2(D-3)H(D+3)p_0(D+2)\\
+ &+5r_*^2(23D-24)(D-2)(D+3)p_2(D+2)\\
+ &+144r_*^2(D+2)(D-2)Hp_4(D+2).
+\end{aligned}
+\]
+Both multipliers are positive on their respective intervals. Keeping the radial factor $r_*^2$ is essential since the weights were normalized separately at each energy.
+
+\section{Exact positivity over continuous domains}
+
+The following finite computation is part of the proof. All endpoint decimals denote rationals. We give both the transformation and its parameters so the computation can be reconstructed without an optimization solver.
+
+\textbf{Coefficient lemma.} Throughout the external band of Theorem 1 the fourth column gives a strictly positive vacuum value $P(a,0,0)$. The three ungrouped regions have nonnegative action and both cleared polynomials are nonnegative on the closures of their stated intervals.
+
+For a polynomial $f=\sum_{h=0}^d c_h x^h$ on $[0,1]$, the Bernstein coefficients are
+\[
+ b_i=\sum_{h\le i}c_h\binom{i}{h}/\binom{d}{h}.
+\]
+Indeed expanding $x^h(x+1-x)^{d-h}$ gives the stated change of basis. The basis functions are nonnegative and sum to one. On a finite interval substitute the affine map from $[0,1]$ first. On a terminal ray substitute the left endpoint plus a nonnegative variable and retain the power basis. Tensor products preserve the sign implication. Thus a finite list of rational comparisons controls infinite tails without truncating the spectrum.
+
+Divide the external interval into eight equal pieces. For the ungrouped regions take $s=707/500<\sqrt2$, use $e=sE_{\min}+v$, $v\ge0$, with $E_{\min}=3,5,j+1$ respectively. For the last domain also put $j=4+w$. This enlarges the domain. Use breakpoints
+\[
+ v:\ 0,1/8,1/4,1/2,1,2,4,8,16,\qquad
+ w:\ 0,1/4,1/2,1,2,4,8,16
+\]
+and append the two terminal rays. In grouped expressions the same root must be used in every occurrence. Substitute a common variable $t$ in place of $\sqrt2$ in both $p$ and $r_*$, with
+$1.41421356237\le t\le1.41421356238$ by squaring. Use 32 equal dimension pieces for each family and the entire root interval on each piece.
+
+The exact sign checks in \texttt{cft/verify\_spin\_two\_147.py} give the following counts. Each row uses the recurrence above, affine substitution and the coefficient transform on each finite coordinate.
+\[
+\begin{array}{lrr}
+\text{Region}&\text{Boxes}&\text{Coefficients}\\\hline
+\text{Vacuum}&8&80\\
+j=0&72&7200\\
+j=2&72&7200\\
+j\ge4&576&576000\\
+Q_0&256&368640\\
+Q_2&256&399360\\\hline
+\text{Total}&1240&1358480
+\end{array}
+\]
+No coefficient has the wrong sign. This proves the coefficient lemma by finite arithmetic. The code uses rational operations in Python and SymPy. The subdivision points are part of the certificate, while any search used to select the weights is immaterial.
+
+\textbf{Proof of Theorem 1.} Apply the functional to the crossing expansion. Normal convergence on a smaller complex neighbourhood permits finite differentiation and grouping. Every group contributes a nonnegative multiple of its cleared expression. All remaining states have nonnegative action and the identity contributes strictly positively. Their sum cannot vanish. The calculation includes the lower endpoint $147/100$, hence the strict conclusion. $\square$
+
+\section{A mixed-channel obstruction}
+
+We prove Theorem 2 independently. Put $\lambda=\lambda_{\sigma\sigma\epsilon}$, $\gamma=\lambda_{\epsilon\epsilon\epsilon}$, $k_h=(4r_*)^h$. Work at the collinear points $rn,-rn,-n,n$ for a unit vector $n$. Use the pair normalization
+\[
+ |ij\rangle=2^{h_i+h_j}\phi_i(n)\phi_j(-n)|0\rangle,\qquad
+ A_i(r)=\langle ii|r^{D}|ii\rangle
+\]
+where $D$ now denotes the dilatation operator. Inner products are interpreted with radial propagation. In each identical amplitude the identity contributes one. The primary $\epsilon$ contributes $k_b\lambda^2$ or $k_b\gamma^2$. Let $R_\sigma,R_\epsilon$ be the respective residual squared norms at $r_*$. All residual energies are at least three by the identical-pair parity rule, $b+2>3$, the assumed scalar spectrum and spin unitarity.
+
+At $u=v=1/4$ mixed crossing reads
+\[
+ A_{\rm odd}=\langle\epsilon\sigma|r_*^D|\epsilon\sigma\rangle
+ =\langle\epsilon\epsilon|r_*^D|\sigma\sigma\rangle
+ \le 1+k_b|\lambda\gamma|+\sqrt{R_\sigma R_\epsilon}.
+\]
+For clarity, reduced crossing is $v^{(a+b)/2}G_{\sigma\sigma\epsilon\epsilon}(u,v)
+=u^aG_{\epsilon\sigma\sigma\epsilon}(v,u)$. The odd reduced function carries the factor $u^{(b-a)/2}$ relative to the radial amplitude at the symmetric point. The prefactors therefore cancel. The inequality applies Cauchy--Schwarz only after removing the two explicit directions.
+
+\subsection{A lower bound on the light coupling}
+
+This time multiply the identical diagonal correlator by $(1-t)^{2h}$ with $z=(1+t)/2$. The resulting function is even by crossing. This convention differs from the earlier one by an even analytic factor and requires its own coefficient list. The row of energy $E$ has Taylor coefficients
+\[
+ C_n=[t^n](1-t)^{2h}(\rho((1+t)/2)/r_*)^E .
+\]
+Logarithmic differentiation gives $C_0=1$ and
+\[
+ (n+1)C_{n+1}=\sum_{j=0}^n
+ \left(\sqrt2 E\sum_{k=0}^j(-1)^{j-k}\binom{2k}{k}4^{-k}-2h\right)C_{n-j}.
+\]
+For $h=a$ form $T=(-980C_1+1765C_3-2025C_5+1361C_7)/1000$. Over the entire rectangle the checks give
+\[
+ T(a,0)\ge99/100,\qquad T(a,b)\ge-7/4,\qquad T(a,E)\ge0\quad(E\ge3).
+\]
+The verifier in \texttt{mixed/verify\_wider\_near\_island.py} uses coefficients in $\mathbb Q(\sqrt2)$, subdivides $[3,10]$ by bisection into five accepted closed pieces and checks powers of $E-10$ thereafter. Signs of opposite-sign summands in $p+q\sqrt2$ are decided by comparing $p^2$ and $2q^2$. This avoids evaluating a near-zero polynomial in floating point.
+
+Using $0.68629<4r_*<0.68630<1$ gives $k_a>0.8258$ and $0.5874<k_b<0.5878$. For each comparison take the endpoint giving the worst exponent and raise both positive sides to its denominator. Thus $0\ge0.99-1.75k_b\lambda^2$ implies $\lambda^2>24/25$.
+
+\subsection{Residual norms}
+
+For an identical scalar of dimension $h$, the first odd derivative gives
+$\sum_{E>0}(E-\sqrt2 h)w_E=\sqrt2 h$, where $w_E$ are the actual center weights. Splitting off $\epsilon$ and using the threshold three gives, assuming $|\gamma|\le33/20$,
+\[
+\begin{aligned}
+ R_\sigma&\le\frac{\sqrt2a-(b-\sqrt2a)k_b\lambda^2}{3-\sqrt2a}<0.144,\\
+ R_\epsilon&\le\frac{\sqrt2b+(\sqrt2b-b)k_b\gamma^2}{3-\sqrt2b}<2.932 .
+\end{aligned}
+\]
+Here $\sqrt2a<0.7185$ and $\sqrt2b<1.9983$. The light term in the first numerator is subtracted, which explains why a lower bound on $\lambda^2$ helps. The product of the residual bounds is less than $(13/20)^2$. In particular $A_{\rm odd}-k_b|\gamma\lambda|<1.65$.
+
+\subsection{Four orthogonal directions in the odd family}
+
+Set $d=b-a$. The inverted scalar three-point function divided by its primary value is
+\[
+ (1-2n\cdot v+|v|^2)^{-b/2}
+ (1+2n\cdot v+|v|^2)^{-(2a-b)/2}.
+\]
+Its linear term is $2d(n\cdot v)$ and quadratic part is $-a|v|^2+2(a+d^2)(n\cdot v)^2$. The longitudinal derivative and Laplacian are $2d$ and $4d^2-2a$. The corresponding states $n\cdot P|\sigma\rangle$ and $P^2|\sigma\rangle$ have squared norms $2a$ and $24a(a-1/2)$. To see the trace and traceless factors, commute one special conformal generator through the translations:
+\[
+ K_\mu P_\nu P_\rho|\sigma\rangle=
+ [2(a+1)(\delta_{\mu\nu}P_\rho+\delta_{\mu\rho}P_\nu)
+ -2\delta_{\nu\rho}P_\mu]|\sigma\rangle .
+\]
+Contracting the last two indices and using $P^\dagger=K$ gives the trace norm. For $N=nn^T-I/3$, $N:N=2/3$, the corresponding norm is $8a(a+1)N:N$ and the contracted Hessian is $4(a+d^2)N:N$. The directions are orthogonal by energy and rotation type.
+
+Projection onto these three descendants and the primary now gives $A_{\rm odd}\ge\lambda^2 S$ with
+\[
+ S=k_a\left(1+\frac{2r_*d^2}{a}
+ +\frac{r_*^2(4d^2-2a)^2}{24a(a-1/2)}
+ +\frac{4r_*^2(a+d^2)^2}{3a(a+1)}\right)>2.71.
+\]
+For the last comparison use $r_*>0.17157$, $d\ge1.412-0.5075$, $4d^2-2a>2.257$, the lower endpoint for $a$ in the last numerator and upper endpoints in denominators. The small trace norm near $a=1/2$ is responsible for much of this gain. All denominators are strictly positive on the rectangle.
+
+\textbf{Conclusion of Theorem 2.} Since $|\lambda|>0.979$,
+\[
+ A_{\rm odd}-k_b|\gamma\lambda|
+ >\left(2.71-\frac{0.5878(33/20)}{0.979}\right)\frac{24}{25}>1.65.
+\]
+The lower bound on $|\lambda|$ controls the reciprocal after factoring out $\lambda^2$. The resulting coefficient is positive. This contradicts the mixed upper bound. No estimate on the remaining odd spectrum entered beyond positivity. $\square$
+
+\section{Scope and reproduction}
+
+Run the two principal scripts in their respective directories with Python and SymPy and with assertions enabled. The supplement contains their transcripts and the imported polynomial routines. The first computation certifies an obstruction to a scalar gap. The second certifies an obstruction to simultaneously prescribing two dimensions and one bounded coupling. Dropping the coupling restriction from the second problem removes the uniform residual estimate used here. Dropping conformal symmetry removes the descendant identities and the crossing rows themselves. Neither step follows from these calculations.
+
+\paragraph{Research materials and disclosure.}
+The companion repository is \url{https://github.com/whyqqe/ising-critical-bounds}.
+AI assistants contributed to mathematical development, drafting, programming and partial formalization. The Lean development verifies selected algebraic steps and a conditional crossing contradiction. The nonvacuum sign computations and the analytic CFT inputs remain external to Lean.
+
+\begin{thebibliography}{9}
+\bibitem{HR} M. Hogervorst and S. Rychkov, \emph{Radial Coordinates for Conformal Blocks}, \href{https://arxiv.org/abs/1303.1111}{arXiv:1303.1111}.
+\bibitem{KPS} F. Kos, D. Poland and D. Simmons-Duffin, \emph{Bootstrapping Mixed Correlators in the 3D Ising Model}, \href{https://arxiv.org/abs/1406.4858}{arXiv:1406.4858}.
+\bibitem{ES} S. El-Showk et al., \href{https://arxiv.org/abs/1203.6064}{arXiv:1203.6064}, Section 5.1.
+\bibitem{GZ} Ghosh and Zheng, \href{https://arxiv.org/abs/2608.06497}{arXiv:2608.06497}, Sections 3 and 5.1.
+\bibitem{R} Reehorst, \href{https://arxiv.org/abs/2610.20701}{arXiv:2610.20701}, Sections 2 and 8.
+\bibitem{C} Chang et al., \href{https://arxiv.org/abs/2411.15300}{arXiv:2411.15300}, Table 1.
+\end{thebibliography}
+\end{document}

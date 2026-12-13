@@ -1,0 +1,4 @@
+sigma polynomial: identity >= 456/1000, light primary >= -1031/1000, tail >= 0
+lambda_squared > 3/4, residual product < (712/1000)^2 and A_epsilon < 21/4
+odd multiplier > 167/50; mixed crossing contradicts the residual bound
+excluded: a=[101/200,2021/4000], b=[353/250,1413/1000], |lambda_eee| <= 31/20

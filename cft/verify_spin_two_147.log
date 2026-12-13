@@ -1,0 +1,7 @@
+identity: 8 boxes, 80 exact coefficients
+high spin 0: 72 boxes, 7200 exact coefficients
+high spin 2: 72 boxes, 7200 exact coefficients
+spin four and higher: 576 boxes, 576000 exact coefficients
+grouped low scalar primaries: 256 boxes, 368640 exact coefficients
+grouped low spin-two primaries: 256 boxes, 399360 exact coefficients
+Verified strict scalar bound Delta < 147/100, using order nine.
